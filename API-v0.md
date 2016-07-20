@@ -1,10 +1,17 @@
 ### API v0 (WIP)
 
+Users can login as:
+- "clientname" - can change anything that's connected to that client - domains, users, quota, billing, etc.
+- "domainname" - can change name servers and domain records, see expiration
+- "@domainname" - admin of mail users for that domainname, spam policies
+- "$resellername" - reseller account - can see basic info about his clients - can't change their settings
+- "#administratorname" - administrator account - one that rules them all and in the server bind them
+
 - [[POST /login|API-v0-POST_login]] - log into the system (sign in)
 
 - [[GET /clients|API-v0-GET_clients]] - get clients list
 - POST /client/add - add new client
-- GET /client - get client info
+- [[GET /client|API-v0-GET_client]] - get client info
 - PUT /client/activate - make client active
 - PUT /client/deactivate - make client not active
 - POST /client/password - set client password

@@ -19,8 +19,14 @@ POST
 
 ### output
 
-- cookie session (secure, httponly)
+- HTTP cookie session (secure, httponly)
+- HTTP status code
+ * 200 - OK
+ * 401 - Unauthorized
+- JSON
+ * status - bool status of signing in
+ * info - description of status
 
 ### output JSON
 
-true
+{"status":bool,"info":string}
